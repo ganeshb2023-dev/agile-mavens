@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: arithmetic-app
-        image: ganeshb2023-dev/arithmetic-app:latest
+        image: ganeshb06/arithmetic-app:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
